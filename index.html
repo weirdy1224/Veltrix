@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veltrix | Innovation-Driven Creative Freelance Agency</title>
+    <meta name="description" content="Veltrix is a premier, state-of-the-art freelance agency specializing in AI integration, Web3, Next-Gen Web applications, and premium UI/UX design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Ambient Glow Blobs -->
+    <div class="ambient-glow" id="glow-1"></div>
+    <div class="ambient-glow" id="glow-2"></div>
+    <div class="ambient-glow" id="glow-3"></div>
+
+    <!-- Grid Layout Background -->
+    <div class="background-grid"></div>
+
+    <!-- Floating Navigation Bar -->
+    <header class="navbar-wrapper">
+        <nav class="navbar liquid-glass">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <span class="logo-inner">V</span>
+                </div>
+                <span class="logo-text">VELTRIX FREELANCERS</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#works" class="nav-link">Works</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#contact" class="nav-link">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Switch -->
+                <div class="theme-toggle-container">
+                    <button class="theme-toggle-btn liquid-glass" id="theme-toggle" aria-label="Toggle dark/light theme">
+                        <i class="fa-solid fa-moon icon-dark"></i>
+                        <i class="fa-solid fa-sun icon-light"></i>
+                        <span class="toggle-slider"></span>
+                    </button>
+                </div>
+                <a href="#contact" class="btn btn-primary nav-cta">Let's Talk</a>
+                <button class="mobile-menu-btn" aria-label="Open navigation menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer liquid-glass">
+        <div class="drawer-header">
+            <span class="logo-text">VELTRIX FREELANCERS</span>
+            <button class="drawer-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="drawer-links">
+            <li><a href="#hero" class="drawer-link">Home</a></li>
+            <li><a href="#services" class="drawer-link">Services</a></li>
+            <li><a href="#works" class="drawer-link">Works</a></li>
+            <li><a href="#testimonials" class="drawer-link">Reviews</a></li>
+            <li><a href="#team" class="drawer-link">Team</a></li>
+            <li><a href="#contact" class="drawer-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary drawer-cta">Get Started</a>
+    </div>
+
+    <!-- Main Container -->
+    <main class="content-wrapper">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-tag liquid-glass scroll-reveal">
+                    <span class="tag-glow"></span>
+                    <i class="fa-solid fa-bolt"></i> Next-Gen Website Development
+                </div>
+                <h1 class="hero-title scroll-reveal">
+                    Unleash the Power of <br>
+                    <span class="text-gradient">Websites, Shops & AI Solutions</span>
+                </h1>
+                <p class="hero-desc scroll-reveal">
+                    We engineer premium digital products, high-fidelity user experiences, and custom websites. Outpace the ordinary with our elite squad of developers and creative visionaries.
+                </p>
+                <div class="hero-actions scroll-reveal">
+                    <a href="#works" class="btn btn-primary btn-glow">Explore Works <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                </div>
+
+                <!-- Floating Tech Badges / iOS Widgets -->
+                <div class="hero-widgets">
+                    <div class="widget liquid-glass float-widget-1 scroll-reveal">
+                        <div class="widget-icon cyan-glow"><i class="fa-solid fa-circle-nodes"></i></div>
+                        <div class="widget-info">
+                            <h4>Active Websites</h4>
+                            <p class="stat-num" data-val="142">10+</p>
+                        </div>
+                    </div>
+                    <div class="widget liquid-glass float-widget-2 scroll-reveal">
+                        <div class="widget-icon orange-glow"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="widget-info">
+                            <h4>Client Happiness Rate</h4>
+                            <p class="stat-num">100%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Hero Grid Lines -->
+            <div class="hero-decorations">
+                <div class="decor-line vertical left"></div>
+                <div class="decor-line vertical right"></div>
+                <div class="decor-line horizontal top"></div>
+                <div class="decor-line horizontal bottom"></div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">What We Master</h2>
+                    <p class="section-subtitle">We design and develop future-proof solutions powered by state-of-the-art technologies.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card liquid-glass scroll-reveal" data-spotlight>
+                        <div class="card-glow-bg"></div>
+                        <div class="service-icon purple-gradient">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h3 class="service-title">Social Media Handling</h3>
+                        <p class="service-desc">
+                            Engaging content creation, target audience growth, and data-driven marketing campaigns to amplify your brand presence across major networks.
+                        </p>
+                        <ul class="service-bullets">
+                            <li><i class="fa-solid fa-circle-check"></i> Content Strategy & Scheduling</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Audience Growth & Engagement</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Analytics & Performance Tracking</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card liquid-glass scroll-reveal" data-spotlight>
+                        <div class="card-glow-bg"></div>
+                        <div class="service-icon cyan-gradient">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <h3 class="service-title">Search Engine Optimization (SEO)</h3>
+                        <p class="service-desc">
+                            Optimize your digital footprint, rank higher on search engines, drive organic traffic, and improve domain authority with next-gen technical SEO.
+                        </p>
+                        <ul class="service-bullets">
+                            <li><i class="fa-solid fa-circle-check"></i> On-Page & Off-Page Optimization</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Keyword Research & Strategy</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Technical SEO & Speed Audits</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card liquid-glass scroll-reveal" data-spotlight>
+                        <div class="card-glow-bg"></div>
+                        <div class="service-icon orange-gradient">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="service-title">Premium UI/UX Design</h3>
+                        <p class="service-desc">
+                            Stunning interactive prototypes, fluid micro-interactions, dark/light theme balancing, and immersive iOS liquid-glass UI structures crafted to captivate users.
+                        </p>
+                        <ul class="service-bullets">
+                            <li><i class="fa-solid fa-circle-check"></i> Liquid Glass Design System</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Interactive High-Fi Mockups</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Motion Graphics & Design</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card liquid-glass scroll-reveal" data-spotlight>
+                        <div class="card-glow-bg"></div>
+                        <div class="service-icon green-gradient">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="service-title">Next-Gen Fullstack Apps</h3>
+                        <p class="service-desc">
+                            Blazing fast React, Next.js, and Node.js solutions built with flawless architectural integrity, optimized SEO, and robust security protocols.
+                        </p>
+                        <ul class="service-bullets">
+                            <li><i class="fa-solid fa-circle-check"></i> Real-time Server Sync</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Advanced Cache Management</li>
+                            <li><i class="fa-solid fa-circle-check"></i> SEO & Core Web Vitals Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Section -->
+        <section id="works" class="works-section">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Selected Works</h2>
+                    <p class="section-subtitle">A rotation of our award-winning digital solutions and design masterpieces. Click a card to expand details.</p>
+                </div>
+
+                <!-- 3D Rotating Carousel Container -->
+                <div class="carousel-perspective scroll-reveal">
+                    <div class="carousel-container" id="works-carousel">
+                        <!-- Carousel Cards (will be styled via CSS 3D transforms) -->
+                        <div class="carousel-card liquid-glass" data-index="0" data-project="ramesh">
+                            <div class="card-inner">
+                                <div class="card-screenshot" style="background-image: url('/assets/ramesh.png');"></div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-card liquid-glass" data-index="1" data-project="gkspeedwheels">
+                            <div class="card-inner">
+                                <div class="card-screenshot" style="background-image: url('/assets/gkspeedwheels.png');"></div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-card liquid-glass" data-index="2" data-project="frutico">
+                            <div class="card-inner">
+                                <div class="card-screenshot" style="background-image: url('/assets/frutico.png');"></div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-card liquid-glass" data-index="3" data-project="yaashvan">
+                            <div class="card-inner">
+                                <div class="card-screenshot" style="background-image: url('/assets/yaashvan.png');"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Project Details Panel -->
+                <div class="project-details-panel scroll-reveal" id="project-details-panel">
+                    <div class="panel-content">
+                        <span class="project-tag" id="active-project-tag">Insurance Solutions</span>
+                        <h3 class="project-title" id="active-project-title">P. Ramesh Advisor</h3>
+                        <p class="project-desc" id="active-project-desc">Comprehensive personal and business insurance solutions platform.</p>
+                        <button class="btn btn-primary active-project-btn" id="active-project-btn">Explore Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Carousel Manual Controls -->
+                <div class="carousel-indicators-wrapper scroll-reveal">
+                    <button class="carousel-arrow prev" id="carousel-prev" aria-label="Previous Project"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="carousel-dots" id="carousel-dots">
+                        <!-- Javascript will inject dots -->
+                    </div>
+                    <button class="carousel-arrow next" id="carousel-next" aria-label="Next Project"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Expand Modal (Liquid Glass Overlay) -->
+        <div class="modal-overlay" id="works-modal">
+            <div class="modal-content liquid-glass">
+                <button class="modal-close" id="modal-close-btn" aria-label="Close project modal"><i class="fa-solid fa-xmark"></i></button>
+                <div class="modal-body-layout">
+                    <div class="modal-media" id="modal-project-media">
+                        <!-- Project Screenshot Image -->
+                        <img id="modal-project-image" src="" alt="Project Screenshot" style="width: 100%; height: 100%; object-fit: contain; background-color: #0b0b12; border-radius: var(--border-radius-md); display: none;">
+                        <!-- Default Graphic (Fall-back) -->
+                        <div class="modal-graphic-wrapper" id="modal-default-graphic">
+                            <div class="modal-floating-shape"></div>
+                            <div class="modal-center-icon"><i class="fa-solid fa-cube"></i></div>
+                        </div>
+                    </div>
+                    <div class="modal-info">
+                        <span class="modal-tag" id="modal-project-tag">AI Hub</span>
+                        <h2 class="modal-title" id="modal-project-title">Project Title</h2>
+                        <div class="modal-desc-scroll">
+                            <p class="modal-desc-p1" id="modal-project-desc">Detailed project description goes here...</p>
+                            <div class="project-metrics">
+                                <div class="metric-box liquid-glass">
+                                    <span class="metric-label">Execution Time</span>
+                                    <span class="metric-value" id="modal-metric-time">4 Weeks</span>
+                                </div>
+                                <div class="metric-box liquid-glass">
+                                    <span class="metric-label">Technologies</span>
+                                    <span class="metric-value" id="modal-metric-tech">React, Python, WebGL</span>
+                                </div>
+                            </div>
+                            <div class="project-scope">
+                                <h4>Scope of Work</h4>
+                                <ul id="modal-project-scope-list">
+                                    <li>Architectural design of vector databases</li>
+                                    <li>Front-end component system utilizing glass styling</li>
+                                    <li>Integrations with custom models</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="modal-actions">
+                            <a href="#" class="btn btn-primary" id="modal-project-link" target="_blank">Launch Site <i class="fa-solid fa-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Customer Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Client Voices</h2>
+                    <p class="section-subtitle">Read feedback from our collaborators. Authenticity and dedication in every orbital cycle.</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card liquid-glass scroll-reveal" data-spotlight>
+                        <div class="card-glow-bg"></div>
+                        <div class="testimonial-header">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Focused and committed."</p>
+                        <div class="testimonial-client">
+                            <div class="client-avatar purple-glow">PR</div>
+                            <div class="client-meta">
+                                <h4>P. Ramesh</h4>
+                                <span>P. Ramesh Insurance Advisor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card liquid-glass scroll-reveal" data-spotlight>
+                        <div class="card-glow-bg"></div>
+                        <div class="testimonial-header">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"It was a really smooth and helpful experience."</p>
+                        <div class="testimonial-client">
+                            <div class="client-avatar cyan-glow">MT</div>
+                            <div class="client-meta">
+                                <h4>Monica T.</h4>
+                                <span>GK Speed Wheels</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card liquid-glass scroll-reveal" data-spotlight>
+                        <div class="card-glow-bg"></div>
+                        <div class="testimonial-header">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Dedicated team."</p>
+                        <div class="testimonial-client">
+                            <div class="client-avatar orange-glow">MK</div>
+                            <div class="client-meta">
+                                <h4>Mahesh Khokhe</h4>
+                                <span>Yaashvan Veterinary Services</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section (Cover-Flow Slider) -->
+        <section id="team" class="team-section">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">The Dream Team</h2>
+                    <p class="section-subtitle">Meet the specialized engineering and visual architecture experts pushing the boundaries of web products.</p>
+                </div>
+
+                <!-- Cover Flow Stack Slider -->
+                <div class="team-slider-wrapper scroll-reveal">
+                    <div class="team-slider-container" id="team-slider">
+                        <!-- Team Card 1: Sriram P -->
+                        <div class="team-card liquid-glass" data-index="0">
+                            <div class="team-card-inner">
+                                <div class="team-photo-wrapper">
+                                    <div class="team-photo-backglow purple-glow"></div>
+                                    <img class="team-avatar-img" src="/assets/sriram.png" alt="Sriram P" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 10%; border: 2px solid var(--glass-border); z-index: 2; position: relative;">
+                                </div>
+                                <div class="team-info-header">
+                                    <h3>Sriram P</h3>
+                                    <span class="team-role">Founder & Lead Developer</span>
+                                </div>
+                                <p class="team-bio">Fuses high-performance management with custom software development. Founder of Veltrix.</p>
+                                <div class="team-skills">
+                                    <span class="skill-tag">Management</span>
+                                    <span class="skill-tag">Web Development</span>
+                                    <span class="skill-tag">Systems Architecture</span>
+                                </div>
+                                <div class="team-social">
+                                    <a href="https://www.linkedin.com/in/sriramofficialsit/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="https://sriram-off.netlify.app/" target="_blank" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+                                    <a href="mailto:sriramofficial.sit@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Team Card 2: Suriya P -->
+                        <div class="team-card liquid-glass" data-index="1">
+                            <div class="team-card-inner">
+                                <div class="team-photo-wrapper">
+                                    <div class="team-photo-backglow cyan-glow"></div>
+                                    <img class="team-avatar-img" src="/assets/suriya.jpg" alt="Suriya P" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 15%; border: 2px solid var(--glass-border); z-index: 2; position: relative;">
+                                </div>
+                                <div class="team-info-header">
+                                    <h3>Suriya P</h3>
+                                    <span class="team-role">Lead Full Stack Developer</span>
+                                </div>
+                                <p class="team-bio">Develops responsive, high-performance web products and interactive user interfaces.</p>
+                                <div class="team-skills">
+                                    <span class="skill-tag">Full Stack</span>
+                                    <span class="skill-tag">React / Node.js</span>
+                                    <span class="skill-tag">UI Animations</span>
+                                </div>
+                                <div class="team-social">
+                                    <a href="https://www.linkedin.com/in/suriya016/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="https://suriyap-portfolio.vercel.app/" target="_blank" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+                                    <a href="mailto:psuriya1224@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Team Card 3: Mohammed Ibrahim -->
+                        <div class="team-card liquid-glass" data-index="2">
+                            <div class="team-card-inner">
+                                <div class="team-photo-wrapper">
+                                    <div class="team-photo-backglow orange-glow"></div>
+                                    <img class="team-avatar-img" src="/assets/ibrahim.jpg" alt="Mohammed Ibrahim" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 10%; border: 2px solid var(--glass-border); z-index: 2; position: relative;">
+                                </div>
+                                <div class="team-info-header">
+                                    <h3>Mohammed Ibrahim</h3>
+                                    <span class="team-role">Security and hosting</span>
+                                </div>
+                                <p class="team-bio">Ensures bulletproof site security, optimal server deployment, and hosting infrastructure resilience.</p>
+                                <div class="team-skills">
+                                    <span class="skill-tag">Security</span>
+                                    <span class="skill-tag">Cloud Hosting</span>
+                                    <span class="skill-tag">Server Opt</span>
+                                </div>
+                                <div class="team-social">
+                                    <a href="https://www.linkedin.com/in/mohammed-ibrahim-74b460246/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="mailto:md47ibrahim@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Team Card 4: Moneesh B -->
+                        <div class="team-card liquid-glass" data-index="3">
+                            <div class="team-card-inner">
+                                <div class="team-photo-wrapper">
+                                    <div class="team-photo-backglow purple-glow"></div>
+                                    <img class="team-avatar-img" src="/assets/moneesh.jpg" alt="Moneesh B" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 10%; border: 2px solid var(--glass-border); z-index: 2; position: relative;">
+                                </div>
+                                <div class="team-info-header">
+                                    <h3>Moneesh B</h3>
+                                    <span class="team-role">UI/UX</span>
+                                </div>
+                                <p class="team-bio">Designs premium interactive prototypes, user flows, and modern visual design systems.</p>
+                                <div class="team-skills">
+                                    <span class="skill-tag">UI/UX</span>
+                                    <span class="skill-tag">Figma</span>
+                                    <span class="skill-tag">Visual Design</span>
+                                </div>
+                                <div class="team-social">
+                                    <a href="https://www.linkedin.com/in/moneesh-b-680469256/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="mailto:moneeshbr@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Team Card 5: Vijaya Vigneshwaran R -->
+                        <div class="team-card liquid-glass" data-index="4">
+                            <div class="team-card-inner">
+                                <div class="team-photo-wrapper">
+                                    <div class="team-photo-backglow cyan-glow"></div>
+                                    <img class="team-avatar-img" src="/assets/vijaya.png" alt="Vijaya Vigneshwaran R" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 10%; border: 2px solid var(--glass-border); z-index: 2; position: relative;">
+                                </div>
+                                <div class="team-info-header">
+                                    <h3>VIJAYA VIGNESHWARAN R</h3>
+                                    <span class="team-role">UI/UX</span>
+                                </div>
+                                <p class="team-bio">Translates complex conceptual frameworks into high-fidelity designs and intuitive customer journeys.</p>
+                                <div class="team-skills">
+                                    <span class="skill-tag">Interaction Design</span>
+                                    <span class="skill-tag">Wireframing</span>
+                                    <span class="skill-tag">Prototyping</span>
+                                </div>
+                                <div class="team-social">
+                                    <a href="https://www.linkedin.com/in/vijayavigneshwaran-r/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="mailto:vijayavigneshwaran.05@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Liquid Glass Control Player Dock -->
+                <div class="player-dock-wrapper scroll-reveal">
+                    <div class="player-dock liquid-glass">
+                        <button class="player-btn" id="team-prev" aria-label="Previous Team Member">
+                            <i class="fa-solid fa-backward-step"></i>
+                        </button>
+                        <button class="player-btn play-pause-btn" id="team-play" aria-label="Play Autoplay">
+                            <i class="fa-solid fa-play icon-play"></i>
+                            <i class="fa-solid fa-pause icon-pause hidden"></i>
+                        </button>
+                        <button class="player-btn" id="team-next" aria-label="Next Team Member">
+                            <i class="fa-solid fa-forward-step"></i>
+                        </button>
+                        
+                        <div class="player-divider"></div>
+                        
+                        <!-- Mini visualizer widget or active info tracker -->
+                        <div class="player-track-info">
+                            <span class="track-title" id="team-active-name">Aetherius Storm</span>
+                            <span class="track-artist" id="team-active-role">Lead Architect & Founder</span>
+                        </div>
+                        
+                        <!-- Small Visualizer bar animation (shows when autoplay is playing) -->
+                        <div class="visualizer-bars" id="visualizer">
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container contact-container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Initiate Transmission</h2>
+                    <p class="section-subtitle">Let's craft the next digital landmark. Send us details of your project below.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Form Container -->
+                    <div class="contact-form-wrapper liquid-glass scroll-reveal">
+                        <form id="enquiry-form" class="enquiry-form">
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <label for="client-name">Your Name</label>
+                                    <input type="text" id="client-name" required placeholder="Aether Stark">
+                                    <span class="input-glow"></span>
+                                </div>
+                                <div class="input-group">
+                                    <label for="client-email">Email Address</label>
+                                    <input type="email" id="client-email" required placeholder="aether@veltrix.io">
+                                    <span class="input-glow"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label for="project-type">Project Core</label>
+                                <select id="project-type" required>
+                                    <option value="" disabled selected>Select service domain...</option>
+                                    <option value="sm">Social Media Handling</option>
+                                    <option value="seo">Search Engine Optimization (SEO)</option>
+                                    <option value="uiux">Premium UI/UX Design</option>
+                                    <option value="fullstack">Next-Gen Fullstack Apps</option>
+                                    <option value="custom">Other Innovative Ideas</option>
+                                </select>
+                                <span class="input-glow"></span>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="client-message">Brief Description</label>
+                                <textarea id="client-message" required rows="5" placeholder="Share your vision, constraints, and project expectations..."></textarea>
+                                <span class="input-glow"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full btn-glow">
+                                Dispatch Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Direct Info / Details -->
+                    <div class="contact-details scroll-reveal">
+                        <div class="details-card liquid-glass">
+                            <h3>Veltrix Studio</h3>
+                            <p>Operating in decentralised visual and smart engineering vectors.</p>
+                            
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <span>Orbit-6 Global Agency (Remote Workspace)</span>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <span>hello@veltrix.io</span>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-code-branch"></i></div>
+                                <span>Github: github.com/veltrix-agency</span>
+                            </div>
+                        </div>
+
+                        <!-- Mini widget display -->
+                        <div class="pulse-status liquid-glass">
+                            <span class="pulse-dot"></span>
+                            <span>Currently accepting complex project requests (2 slots left)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-wrapper">
+        <div class="container footer-content">
+            <p>&copy; 2026 VELTRIX Agency. All rights reserved. Crafting top-tier digital ecosystems.</p>
+            <div class="footer-meta">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Security Protocol</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Cursor Glow Effects -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Main JS -->
+    <script src="script.js" type="module"></script>
+</body>
+</html>
